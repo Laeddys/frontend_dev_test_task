@@ -8,9 +8,10 @@
     "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",
-    "moduleResolution": "bundler",
+    "moduleResolution": "node",
     "resolveJsonModule": true,
     "isolatedModules": true,
+    "types": ["jest", "@testing-library/jest-dom"],
     "jsx": "react-jsx",
     "incremental": true,
     "plugins": [
@@ -28,7 +29,10 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "**/*.mts",
+    "src/components/__tests__/ProductCard.test.jsx",
+    "src/components/ProductCard.jsx",
+    "src/components/__tests__/ProductCard.test.оsx"
   ],
   "exclude": ["node_modules"]
 }
